@@ -9,7 +9,7 @@ This repo contains 5 AI agents for B2B sales teams, designed to run in [Claude C
 | Competitive Intelligence | `agents/competitive-intelligence.md` | Research any competitor — positioning, pricing, features, customers, weaknesses |
 | ICP Architect | `agents/icp-architect.md` | Build pain-based ICP segments with programmatic buying signals |
 | Deal Loss Analyzer | `agents/deal-loss-analyzer.md` | Find patterns in why you're losing deals + coaching recommendations |
-| TAM Builder | `agents/tam-builder.md` | Build target account lists through web research |
+| TAM Builder | `agents/tam-builder.md` | Analyze your TAM from a domain — market sizing, targeting criteria, buying signals, tool recs |
 | Outreach Optimizer | `agents/outreach-optimizer.md` | Analyze campaign data, find winners/losers, generate optimization recommendations |
 
 ## How to Use

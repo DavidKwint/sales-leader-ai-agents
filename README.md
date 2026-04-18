@@ -13,7 +13,7 @@ Open-source Claude Code agents for B2B sales leaders. Drop them into your workfl
 | [Competitive Intelligence](agents/competitive-intelligence.md) | Research any competitor — pricing, features, customers, weaknesses. Structured battlecard output. | 3-4 hours per competitor |
 | [ICP Architect](agents/icp-architect.md) | Build pain-based ICP segments with programmatic buying signals you can actually detect. | 2-3 days of ICP workshops |
 | [Deal Loss Analyzer](agents/deal-loss-analyzer.md) | Feed it your CRM data, get pattern analysis on why you're losing deals + specific coaching recs. | 1-2 days of analysis |
-| [TAM Builder](agents/tam-builder.md) | Build target account lists through web research. Verified companies with context, not just names. | 4-8 hours per list |
+| [TAM Builder](agents/tam-builder.md) | Analyze your TAM from a domain — market sizing, firmographic criteria, buying signals, and tool recommendations. | 1-2 days of market research |
 | [Outreach Optimizer](agents/outreach-optimizer.md) | Analyze campaign performance, find winning patterns, get typed recommendations (SCALE/ITERATE/PAUSE). | Weekly optimization cycles |
 
 ---
@@ -125,16 +125,16 @@ cp agents/deal-loss-analyzer.md your-project/.claude/agents/
 
 ### TAM Builder
 
-**Input:** Target criteria (industry, geography, company size, tech stack, etc.)
+**Input:** A company domain (e.g., `gong.io`, `dealfront.com`)
 
-**Output:** Tiered target account list with company details, fit scoring, and buying signals.
+**Output:** Complete TAM analysis — market sizing (TAM/SAM/SOM), firmographic targeting criteria, buying signals with detection methods, recommended tools for list building, and account scoring framework.
 
 **Example prompts:**
-- `Find 50 B2B SaaS companies in DACH with 50-200 employees`
-- `Build a TAM for healthcare IT companies in the US using Salesforce`
-- `Who are the top RevOps companies in Europe?`
+- `Analyze the TAM for gong.io`
+- `What's our addressable market? We're lattice.com`
+- `Help me understand our TAM — we sell sales enablement to mid-market SaaS`
 
-**Best for:** New segment exploration, account list building, market sizing.
+**Best for:** Market sizing, GTM planning, defining targeting criteria before list building.
 
 ---
 
